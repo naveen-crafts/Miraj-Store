@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Miraj.co – Curated with care</title>
+<meta name="claude:search" content="Online storefront for Miraj.co, a small kurti label whose line is Curated with care. Banner tiles, category circles and scrolling rows for New In, The Occasion Edit, Restocked and Sample and Clearance, with stitched and unstitched sets. Visitors search, filter by size and price, open a quick view, customise neckline and sleeve, check delivery by pincode and send the bag as a WhatsApp order. Olive green and cream from the logo. Similar to a boutique fashion catalogue site.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Mukta:wght@400;600&display=swap">
+<style>
+:root{--bg:#eae2d7;--card:#fbf8f1;--ink:#26280f;--muted:#68664a;--ol:#4a4f22;--ol2:#6f7a3a;--gold:#b8913a;--line:#d6cdb8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#181a0c;--card:#23260f;--ink:#efe9d6;--muted:#b0ad88;--ol:#d3d79a;--ol2:#a3ab5a;--line:#3a3d22}.mark{mix-blend-mode:normal!important;border-radius:8px}}
+:root[data-theme="dark"]{--bg:#181a0c;--card:#23260f;--ink:#efe9d6;--muted:#b0ad88;--ol:#d3d79a;--ol2:#a3ab5a;--line:#3a3d22}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.1;margin:0}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.ann{background:var(--ol);color:var(--bg);text-align:center;font-size:.9rem;padding:7px 12px}
+.hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.in{display:flex;align-items:center;gap:12px;padding:10px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 1.3rem "Cormorant Garamond",serif;letter-spacing:.16em;color:var(--ol);margin-right:auto}
+.mark{height:44px;width:auto;mix-blend-mode:multiply}
+.srch{flex:1 1 240px;max-width:380px;padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card)}
+.ib{position:relative;background:none;border:1.5px solid var(--line);border-radius:999px;padding:7px 15px}
+.cnt{position:absolute;top:-7px;right:-4px;background:var(--gold);color:#1d1d0a;font-size:.75rem;font-weight:600;border-radius:999px;min-width:21px;text-align:center;padding:0 5px}
+.btn{display:inline-block;background:var(--ol);color:var(--bg);border:0;border-radius:999px;padding:12px 26px;font-weight:600;text-decoration:none}
+.btn.o{background:none;color:var(--ol);border:1.5px solid var(--ol)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;padding-top:48px;padding-bottom:40px}
+.hero h1{font-size:clamp(2.4rem,6vw,4rem);color:var(--ol)}
+.hero p{max-width:48ch;color:var(--muted);margin:14px 0 24px}
+.hero .bt{display:flex;gap:12px;flex-wrap:wrap}
+.hero svg{width:100%;max-width:340px;justify-self:center}
+.trust{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin:0;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--muted);font-size:.95rem;justify-content:center}
+.shop{padding:44px 0 70px}.shop h2{font-size:2.2rem}
+.tb{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 8px}
+.chip{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:6px 16px}
+.chip[aria-pressed="true"]{background:var(--ol);border-color:var(--ol);color:var(--bg)}
+.tb label{color:var(--muted);font-size:.92rem}
+select,.nm,.pn,.cp{padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--card)}
+input[type=range]{accent-color:var(--ol2);vertical-align:middle;width:130px}
+.meta{display:flex;justify-content:space-between;color:var(--muted);font-size:.92rem;margin:6px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer}
+.card:hover{border-color:var(--ol2)}
+.sw{display:grid;place-items:center;padding:24px 0 12px}.sw svg{width:96px;height:134px}
+.inf{padding:6px 16px 16px}.inf h3{font-size:1.25rem}.fab{color:var(--muted);font-size:.9rem;display:block}
+.inf s{color:var(--muted);font-size:.9rem}.inf em{color:var(--ol2);font-style:normal;font-size:.88rem;font-weight:600}
+.tag{position:absolute;top:10px;left:10px;background:var(--gold);color:#1d1d0a;font-size:.8rem;font-weight:600;padding:2px 10px;border-radius:999px}
+.heart{position:absolute;top:8px;right:8px;width:38px;height:38px;border-radius:50%;border:0;background:var(--card);color:var(--line);font-size:1.2rem}
+.heart.on{color:#a63a3a}
+.empty{text-align:center;padding:50px 0;color:var(--muted)}
+.steps{background:var(--card);border-block:1px solid var(--line);padding:46px 0}
+.steps ol{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.steps li{display:flex;gap:14px}.steps b{flex:none;width:38px;height:38px;border-radius:50%;background:var(--ol);color:var(--bg);display:grid;place-items:center}
+.steps h2,.faq h2{font-size:2rem}.steps p{margin:2px 0 0;color:var(--muted)}
+.faq{padding:46px 0 40px}.faq details{border-bottom:1px solid var(--line);padding:12px 0;max-width:760px}
+.faq summary{cursor:pointer;font-weight:600}.faq p{margin:8px 0 0;color:var(--muted)}
+footer{padding:26px 0 40px;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
+.wf{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:15;background:var(--ol);color:var(--bg);border-radius:999px;padding:11px 20px;text-decoration:none;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+dialog{border:0;border-radius:16px;padding:0;background:var(--card);color:var(--ink);width:min(760px,calc(100% - 24px));max-height:calc(100% - 24px)}
+dialog::backdrop{background:rgba(20,22,8,.55)}
+.x{position:absolute;top:8px;right:10px;border:0;background:none;font-size:1.8rem;line-height:1}
+.pdg{display:grid;grid-template-columns:1fr 1.2fr;gap:6px}.pdg>div{padding:26px}
+.big{display:grid;place-items:center}.big svg{width:150px;height:210px}
+.pill{border:1.5px solid var(--line);background:none;border-radius:10px;min-width:48px;padding:6px 10px;margin:0 6px 6px 0}
+.pill[aria-pressed="true"]{background:var(--ol);color:var(--bg);border-color:var(--ol)}.pill:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.lk{background:none;border:0;color:var(--ol2);text-decoration:underline;padding:0}
+table{border-collapse:collapse;width:100%;margin:12px 0}td,th{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left}
+#cart{position:fixed;top:0;right:0;bottom:0;width:min(430px,100%);background:var(--card);transform:translateX(100%);transition:transform .25s;z-index:50;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);box-shadow:-10px 0 30px rgba(0,0,0,.2)}
+#cart.open{transform:none}
+#ov{position:fixed;inset:0;background:rgba(20,22,8,.5);z-index:45;display:none}#ov.on{display:block}
+.ch{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--line)}.ch h2{font-size:1.6rem}
+.cb{flex:1;overflow:auto;padding:14px 20px}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin:6px 0 14px}.bar i{display:block;height:100%;background:var(--ol2);transition:width .3s}
+#items{list-style:none;margin:0;padding:0}#items li{display:grid;grid-template-columns:54px 1fr auto;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+#items li.e{display:block;color:var(--muted)}
+.th{display:grid;place-items:center;border-radius:8px;height:70px}.th svg{width:34px;height:48px}.ci span{display:block;color:var(--muted);font-size:.9rem}
+.q{display:flex;align-items:center;gap:8px;margin-top:4px}.q button{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);background:none}.q .rm{width:auto;border:0;color:var(--muted);text-decoration:underline}
+.f{display:grid;gap:8px;margin-top:14px}.f .r{display:flex;gap:8px}.f .r input{flex:1;min-width:0}.f small{color:var(--muted)}
+.pay{display:flex;gap:8px;flex-wrap:wrap}.pay label{flex:1 1 150px;border:1.5px solid var(--line);border-radius:10px;padding:8px 10px;font-size:.92rem}
+.pay label:has(input:checked){border-color:var(--ol2);background:var(--bg)}
+.cf{border-top:1px solid var(--line);padding:12px 20px calc(14px + env(safe-area-inset-bottom,0px))}
+.sm div{display:flex;justify-content:space-between;color:var(--muted)}.sm .t{color:var(--ink);font-weight:600;font-size:1.15rem;margin-top:4px}
+.cf .btn{display:block;text-align:center;margin-top:10px}
+#toast{position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--ol);color:var(--bg);padding:9px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;z-index:60}#toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:720px){.hero .wrap{grid-template-columns:1fr}.hero svg{max-width:240px;order:-1}.pdg{grid-template-columns:1fr}.big svg{width:110px;height:154px}.srch{order:5;flex-basis:100%;max-width:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+.ann{overflow:hidden;white-space:nowrap;padding:7px 0}.mq{display:flex;width:max-content;animation:mq 32s linear infinite}.mq span{padding-right:2.5rem}@keyframes mq{to{transform:translateX(-50%)}}
+.nv{border-top:1px solid var(--line)}.nv .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}.nv a,.nv button{background:none;border:0;padding:9px 13px;white-space:nowrap;text-decoration:none;color:var(--muted);font-size:.95rem}.nv a:hover,.nv button:hover{color:var(--ol)}
+.ban{padding-top:22px}.b1{background-color:#4a4f22;color:#f3ecdc;border-radius:18px;padding:44px;display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:center;background-image:radial-gradient(circle at 14px 14px,rgba(227,199,121,.28) 2px,transparent 2.5px);background-size:34px 34px}
+.b1 small{letter-spacing:.2em;color:#e3c779}.b1 h1{font-size:clamp(2.4rem,6vw,4rem);margin:8px 0}.b1 p{max-width:46ch;margin:0 0 22px;color:#e4dcc6}.b1 .bt{display:flex;gap:12px;flex-wrap:wrap}.b1 svg{width:100%;max-width:280px;justify-self:center}
+.btn.g{background:#e3c779;color:#2a2c10}.btn.o2{background:none;color:#f3ecdc;border:1.5px solid #f3ecdc}
+.bg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:16px}
+.tl{position:relative;border:0;border-radius:16px;min-height:210px;background:color-mix(in srgb,var(--c) 18%,var(--card));text-align:left;padding:22px;display:flex;align-items:flex-end;overflow:hidden;color:var(--ink)}
+.tl svg{position:absolute;right:16px;top:14px;width:84px;height:118px;color:var(--c);transition:transform .3s}.tl:hover svg{transform:translateY(-5px) rotate(-3deg)}
+.tl h2{font-size:1.7rem}.tl i{font-style:normal;color:var(--ol2);font-weight:600;text-decoration:underline}
+.cr{display:flex;gap:18px;overflow-x:auto;padding:12px 0 4px}.ct{flex:0 0 120px;background:none;border:0;text-align:center}
+.ct span{display:grid;place-items:center;width:104px;height:104px;margin:0 auto 8px;border-radius:50%;background:color-mix(in srgb,var(--c) 20%,var(--card));color:var(--c);border:2px solid var(--line)}.ct svg{width:44px;height:62px}.ct:hover span{border-color:var(--gold)}
+.sec{margin:34px 0}.sh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}.sh h2{font-size:1.9rem}
+.row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:10px}.row .card{flex:0 0 220px;scroll-snap-align:start}
+.card.sold .sw,.card.sold .inf{opacity:.55}.tag.so{background:var(--muted);color:var(--bg)}.cu{display:grid;gap:8px}.cu label{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.story{background:#4a4f22;color:#f3ecdc;padding:58px 0;text-align:center}.story small{letter-spacing:.2em;color:#e3c779}.story h2{font-size:2.4rem;margin:8px 0}.story p{max-width:56ch;margin:0 auto 22px}
+.rv{padding:44px 0}.rc{flex:0 0 280px;margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}.rc p{margin:6px 0;color:var(--muted)}
+.join{background:var(--card);border-block:1px solid var(--line);padding:46px 0;text-align:center}.join h2{font-size:2rem}.join p{color:var(--muted)}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}footer h3{color:var(--ink);font-size:1.35rem;margin-bottom:6px}footer a{color:var(--muted)}
+@media (max-width:720px){.b1{grid-template-columns:1fr;padding:28px}.b1 svg{max-width:200px;order:-1}.nv .wrap{justify-content:flex-start}}
+.sw.ph,.big.ph{padding:0}.sw.ph img,.big.ph img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}.big.ph img{max-height:440px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="k" viewBox="0 0 100 140"><path d="M38 6Q50 22 62 6L82 16 96 52 82 57 78 48 85 134H15L22 48 18 57 4 52 18 16Z" fill="currentColor"/><path d="M38 6Q50 22 62 6" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2"/><rect x="15.6" y="118" width="69" height="6" fill="#fff" fill-opacity=".5"/><circle cx="50" cy="60" r="3" fill="#fff" fill-opacity=".6"/><circle cx="50" cy="76" r="3" fill="#fff" fill-opacity=".6"/><circle cx="50" cy="92" r="3" fill="#fff" fill-opacity=".6"/></symbol></svg>
+
+<div class="ann"><div class="mq"><span>The Pongal Edit, coming soon ✦ Shipping across India ✦ ₹50 off when you pay by UPI ✦ Free shipping above ₹1,499 ✦ </span><span aria-hidden="true">The Pongal Edit, coming soon ✦ Shipping across India ✦ ₹50 off when you pay by UPI ✦ Free shipping above ₹1,499 ✦ </span></div></div>
+<header class="hd"><div class="wrap in">
+<a class="logo" href="#"><img class="mark" src="data:image/jpeg;base64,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" alt="" width="47" height="44">MIRAJ.CO</a>
+<input class="srch" id="q" type="search" placeholder="Search kurtis, fabrics, occasions" aria-label="Search kurtis">
+<button class="ib" data-a="wishf" aria-label="Saved kurtis">♥ Saved <span class="cnt" id="fc" hidden></span></button>
+<button class="ib" data-a="bag" aria-label="Open bag">Bag <span class="cnt" id="bc" hidden></span></button></div>
+<nav class="nv" aria-label="Main"><div class="wrap"><a href="#">Home</a><button data-a="cat" data-v="New In" data-go="1">New Arrivals</button><button data-a="cat" data-v="Stitched" data-go="1">Stitched sets</button><button data-a="cat" data-v="Unstitched" data-go="1">Unstitched sets</button><button data-a="cat" data-v="Occasion Edit" data-go="1">The Occasion Edit</button><button data-a="cat" data-v="Sale" data-go="1">Sample &amp; Clearance</button><a href="#story">About</a><a href="#contact">Contact</a><button data-a="photos">Preview with my photos</button></div></nav></header>
+
+<section class="ban wrap"><div class="b1"><div><small>THE PONGAL EDIT · COMING SOON</small><h1>Kurtis, curated with care</h1><p>Festive pieces for Pongal and the new year, picked by hand. Join our WhatsApp channel to shop before everyone else.</p>
+<div class="bt"><a class="btn g" id="wc" href="#" target="_blank" rel="noopener">Get early access</a><button class="btn o2" data-a="sg">Find my size</button></div></div>
+<svg viewBox="0 0 300 170" role="img" aria-label="Three kurtis"><use href="#k" x="5" y="34" width="86" height="120" style="color:#8b9a6b"/><use href="#k" x="205" y="34" width="86" height="120" style="color:#e3c779"/><use href="#k" x="75" y="6" width="150" height="161" style="color:#f3ecdc"/></svg></div>
+<div class="bg"><button class="tl" data-a="cat" data-v="Unstitched" data-go="1" style="--c:#6f7a3a"><svg viewBox="0 0 100 140" aria-hidden="true"><use href="#k"/></svg><span><h2>Unstitched Sets</h2><i>Explore</i></span></button><button class="tl" data-a="cat" data-v="Stitched" data-go="1" style="--c:#4a4f22"><svg viewBox="0 0 100 140" aria-hidden="true"><use href="#k"/></svg><span><h2>Stitched Sets</h2><i>Explore</i></span></button><button class="tl" data-a="cat" data-v="Occasion Edit" data-go="1" style="--c:#b8913a"><svg viewBox="0 0 100 140" aria-hidden="true"><use href="#k"/></svg><span><h2>The Occasion Edit</h2><i>Explore</i></span></button><button class="tl" data-a="cat" data-v="Sale" data-go="1" style="--c:#7a5a3a"><svg viewBox="0 0 100 140" aria-hidden="true"><use href="#k"/></svg><span><h2>Sample &amp; Clearance</h2><i>Explore</i></span></button></div></section>
+<ul class="trust wrap"><li>Free alterations on first order</li><li>7-day size exchange</li><li>UPI and cash on delivery</li><li>Replies on WhatsApp</li></ul>
+<section class="wrap" style="padding-top:34px"><h2 style="font-size:1.9rem">Shop by category</h2><div class="cr"><button class="ct" data-a="cat" data-v="Unstitched" data-go="1" style="--c:#6f7a3a"><span><svg viewBox="0 0 100 140" aria-hidden="true"><use href="#k"/></svg></span>Unstitched</button><button class="ct" data-a="cat" data-v="Stitched" data-go="1" style="--c:#4a4f22"><span><svg viewBox="0 0 100 140" aria-hidden="true"><use href="#k"/></svg></span>Stitched</button><button class="ct" data-a="cat" data-v="Occasion Edit" data-go="1" style="--c:#b8913a"><span><svg viewBox="0 0 100 140" aria-hidden="true"><use href="#k"/></svg></span>Occasion Edit</button><button class="ct" data-a="cat" data-v="New In" data-go="1" style="--c:#8b9a6b"><span><svg viewBox="0 0 100 140" aria-hidden="true"><use href="#k"/></svg></span>New In</button><button class="ct" data-a="cat" data-v="Restocked" data-go="1" style="--c:#7a5a3a"><span><svg viewBox="0 0 100 140" aria-hidden="true"><use href="#k"/></svg></span>Restocked</button></div></section>
+<div class="wrap" id="secs"></div>
+
+<section class="shop" id="shop"><div class="wrap">
+<h2>All kurtis</h2>
+<div class="tb" id="cats"></div>
+<div class="tb"><label>Size</label><span id="szs"></span>
+<label>Up to <b id="pl">₹4,000</b> <input type="range" id="pr" min="500" max="4000" step="100" value="4000" aria-label="Maximum price"></label>
+<label>Sort <select id="so"><option value="pop">Popular</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option></select></label></div>
+<div class="meta"><span id="rc"></span><button class="lk" data-a="clr">Clear filters</button></div>
+<div class="grid" id="grid"></div>
+<div class="empty" id="em" hidden>No kurtis match these filters. <button class="lk" data-a="clr">Clear filters</button></div>
+</div></section>
+
+<section class="steps"><div class="wrap"><h2>How ordering works</h2><ol>
+<li><b>1</b><div><h3>Pick your kurtis</h3><p>Choose a size, add to your bag and check delivery for your pincode.</p></div></li>
+<li><b>2</b><div><h3>Send the order</h3><p>One tap sends your bag to us on WhatsApp, with your name and total.</p></div></li>
+<li><b>3</b><div><h3>Confirm and pay</h3><p>We confirm stock and share a UPI link, or you pay on delivery.</p></div></li></ol></div></section>
+
+<section class="story" id="story"><div class="wrap"><small>OUR STORY</small><h2>Rooted in Chennai, made for every day</h2><p>Miraj.co chooses each kurti for how the fabric feels, how it falls and how it holds up after many washes. Nothing goes on this page unless we would wear it ourselves.</p><a class="btn g" href="#faq">Read our promises</a></div></section>
+<section class="rv" id="rv" hidden><div class="wrap"><h2 style="font-size:2rem">Let customers speak for us</h2><div class="row" id="rvl"></div></div></section>
+<section class="faq" id="faq"><div class="wrap"><h2>Questions</h2>
+<details><summary>How do I choose my size?</summary><p>Use Find my size at the top and enter your bust in inches. Between two sizes, go one up.</p></details>
+<details><summary>Can I exchange a kurti?</summary><p>Yes, size exchanges are accepted within 7 days if the kurti is unworn with tags.</p></details>
+<details><summary>Do you deliver outside Chennai?</summary><p>Yes, we ship across India. Enter your pincode in the bag for an estimate.</p></details>
+<details><summary>Is cash on delivery available?</summary><p>Yes. Paying by UPI before dispatch saves you ₹50.</p></details>
+</div></section>
+
+<section class="join"><div class="wrap"><h2>Join the Miraj.co family</h2><p>Be the first to know about new arrivals, restocks and festive edits.</p><a class="btn" id="wc2" href="#" target="_blank" rel="noopener">Join the WhatsApp channel</a></div></section>
+<footer id="contact"><div class="wrap fg"><div><h3>Quick links</h3><a href="#faq">Return and exchange</a><br><a href="#faq">Shipping</a><br><a href="#faq">Cash on delivery</a></div>
+<div><h3>Why Miraj.co?</h3>Curated with care. Soft fabrics, honest prices and a size guide you can trust.</div>
+<div><h3>Contact</h3><b>Miraj.co</b><br>12, Usman Road, T. Nagar, Chennai 600017<br>WhatsApp: <a id="wn" href="#">+91 99999 99999</a><br>Email: hello@yourdomain.in<br>Payments: UPI, cards, cash on delivery</div></div></footer>
+<a class="wf" id="wf" href="#" target="_blank" rel="noopener">Chat on WhatsApp</a>
+
+<dialog id="pd" aria-label="Kurti details"><button class="x" data-a="close" aria-label="Close">×</button><div id="pdb"></div></dialog>
+<dialog id="sz" aria-label="Size guide"><button class="x" data-a="close" aria-label="Close">×</button><div style="padding:26px"><h2>Find my size</h2>
+<p><label>Your bust in inches <input class="nm" id="bu" type="number" min="28" max="60" inputmode="decimal" style="width:90px"></label> <b id="fr"></b></p>
+<table><tr><th>Size</th><th>Bust</th><th>Waist</th><th>Length</th></tr><tr><td>S</td><td>32–34</td><td>28–30</td><td>44</td></tr><tr><td>M</td><td>35–36</td><td>31–32</td><td>44</td></tr><tr><td>L</td><td>37–38</td><td>33–34</td><td>45</td></tr><tr><td>XL</td><td>39–41</td><td>35–37</td><td>45</td></tr><tr><td>XXL</td><td>42–44</td><td>38–40</td><td>46</td></tr></table><small style="color:var(--muted)">Body measurements in inches. Kurti length is shoulder to hem.</small></div></dialog>
+
+<div id="ov" data-a="cx"></div>
+<aside id="cart" aria-label="Your bag" inert>
+<div class="ch"><h2>Your bag</h2><button class="x" style="position:static" data-a="cx" aria-label="Close bag">×</button></div>
+<div class="cb"><small id="pt"></small><div class="bar"><i id="pg"></i></div><ul id="items"></ul>
+<div class="f"><div class="r"><input class="pn" id="pin" inputmode="numeric" maxlength="6" placeholder="Delivery pincode" aria-label="Delivery pincode"><button class="btn o" style="padding:8px 18px" data-a="pin">Check</button></div><small id="pm"></small>
+<div class="r"><input class="cp" id="cpn" placeholder="Coupon code" aria-label="Coupon code"><button class="btn o" style="padding:8px 18px" data-a="cpn">Apply</button></div><small id="cm">Try MIRAJ10 for 10% off.</small>
+<div class="pay"><label><input type="radio" name="pay" value="upi" checked> UPI, save ₹50</label><label><input type="radio" name="pay" value="cod"> Cash on delivery</label></div>
+<input class="nm" id="nm" placeholder="Your name" aria-label="Your name"></div></div>
+<div class="cf"><div class="sm" id="sm"></div><a class="btn" id="wa" data-a="wa" href="#" target="_blank" rel="noopener">Send order on WhatsApp</a></div>
+</aside>
+<input type="file" id="pf" accept="image/*" multiple hidden>
+<div id="toast" role="status"></div>
+
+<script>
+var PH="919884295853",FREE=1499,KEY="miraj1";
+var P=[
+{n:"Jasmine Cotton Kurta Set",f:"Pure cotton, kurta and dupatta",p:2499,o:2499,col:"#6f7a3a",b:"New",g:["New In","Stitched"],d:"A soft cotton kurta with a hand-block jasmine print and a matching dupatta.",s:"S,M,L,XL,XXL"},
+{n:"Olive Grove Unstitched Set",f:"Cotton, 2-piece",p:1799,o:1799,col:"#4a4f22",b:"New",g:["New In","Unstitched"],d:"Two pieces of cotton with a woven border, ready to be tailored to your own pattern.",s:"Free size"},
+{n:"Gold Leaf Unstitched Set",f:"Cotton, 2-piece",p:1699,o:1699,col:"#b8913a",b:"",g:["Restocked","Unstitched"],d:"Warm gold cotton with a leaf border. Back in stock after selling out.",s:"Free size"},
+{n:"Sage Garden Kurta Set",f:"Cotton, kurta and dupatta",p:2499,o:2499,col:"#8b9a6b",b:"",g:["Restocked","Stitched"],d:"A calm sage kurta set for every day. Restocked in all sizes.",s:"S,M,L,XL"},
+{n:"Festive Zari Kurta Set",f:"Art silk with zari",p:3599,o:3599,col:"#2f3a1c",b:"Bestseller",g:["Occasion Edit","Stitched"],d:"A rich drape with a zari yoke, made for weddings and festivals.",s:"M,L,XL"},
+{n:"Chanderi Celebration",f:"Chanderi silk-cotton",p:3399,o:3399,col:"#a38f5c",b:"",g:["Occasion Edit","Stitched"],d:"A light sheen and a zari border at the hem.",s:"S,M,L",sold:1},
+{n:"Embroidered Georgette Set",f:"Georgette",p:3599,o:3599,col:"#3f5a3a",b:"",g:["Occasion Edit","Stitched"],d:"Chikankari-style embroidery on flowing georgette.",s:"M,L,XL,XXL"},
+{n:"Everyday Cotton Kurta",f:"Soft cotton, kurta only",p:1199,o:1599,col:"#7a5a3a",b:"",g:["Sale","Stitched"],d:"Our lightest kurta for hot Chennai days. Sample piece at a reduced price.",s:"S,M"},
+{n:"Linen Tunic",f:"Cotton-linen blend",p:1399,o:1899,col:"#5e6b4a",b:"",g:["Sale","Stitched"],d:"A breathable linen blend with a relaxed fit.",s:"S,M,L"},
+{n:"Short Cotton Kurta",f:"Cotton",p:899,o:1299,col:"#c0ab7a",b:"",g:["Sale","Stitched"],d:"A hip-length kurta to wear with jeans or leggings.",s:"S,M,L,XL"}
+];
+P.forEach(function(x,i){x.i=i;x.s=x.s.split(",")});
+var REV=[],IMG={};
+function pic(x){return IMG[x.i]?'<img src="'+IMG[x.i]+'" alt="'+x.n+'">':'<svg viewBox="0 0 100 140" style="color:'+x.col+'" aria-hidden="true"><use href="#k"/></svg>'}
+var SZ=["S","M","L","XL","XXL"],CATS=["All","New In","Stitched","Unstitched","Occasion Edit","Restocked","Sale"];
+var st={cat:"All",size:"",max:4000,sort:"pop",q:"",wish:false,pref:""},cart=[],fav=[],coupon=false,pay="upi",cur=0,sel="";
+var $=function(s){return document.querySelector(s)};
+try{var sv=JSON.parse(localStorage.getItem(KEY)||"{}");cart=sv.c||[];fav=sv.f||[];st.pref=sv.s||""}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({c:cart,f:fav,s:st.pref}))}catch(e){}}
+function rs(n){return "₹"+n.toLocaleString("en-IN")}
+function toast(m){var t=$("#toast");t.textContent=m;t.className="on";clearTimeout(toast.t);toast.t=setTimeout(function(){t.className=""},2200)}
+function list(){var q=st.q.toLowerCase().trim();var a=P.filter(function(x){return(st.cat==="All"||x.g.indexOf(st.cat)>-1)&&x.p<=st.max&&(!st.size||x.s.indexOf(st.size)>-1)&&(!q||(x.n+" "+x.f+" "+x.g.join(" ")).toLowerCase().indexOf(q)>-1)&&(!st.wish||fav.indexOf(x.i)>-1)});
+if(st.sort==="lo")a.sort(function(a,b){return a.p-b.p});if(st.sort==="hi")a.sort(function(a,b){return b.p-a.p});return a}
+function card(x){var f=fav.indexOf(x.i)>-1,sale=x.o>x.p;return '<article class="card'+(x.sold?' sold':'')+'" tabindex="0" data-a="open" data-i="'+x.i+'"><button class="heart'+(f?' on':'')+'" data-a="heart" data-i="'+x.i+'" aria-pressed="'+f+'" aria-label="Save '+x.n+'">♥</button>'+(x.sold?'<span class="tag so">Sold out</span>':x.b?'<span class="tag">'+x.b+'</span>':sale?'<span class="tag">Sale</span>':'')+'<div class="sw'+(IMG[x.i]?' ph':'')+'" style="background:'+x.col+'22">'+pic(x)+'</div><div class="inf"><h3>'+x.n+'</h3><span class="fab">'+x.f+'</span><b>'+rs(x.p)+'</b>'+(sale?' <s>'+rs(x.o)+'</s> <em>'+Math.round(100-x.p/x.o*100)+'% off</em>':'')+'</div></article>'}
+function secs(){$("#secs").innerHTML=[["New In","New In"],["Occasion Edit","The Occasion Edit"],["Restocked","Restocked"],["Sale","Sample &amp; Clearance"]].map(function(s){var a=P.filter(function(x){return x.g.indexOf(s[0])>-1});return a.length?'<div class="sec"><div class="sh"><h2>'+s[1]+'</h2><button class="lk" data-a="cat" data-v="'+s[0]+'" data-go="1">View all</button></div><div class="row">'+a.map(card).join("")+'</div></div>':''}).join("")}
+function revs(){if(!REV.length)return;$("#rv").hidden=false;$("#rvl").innerHTML=REV.map(function(r){return '<figure class="rc"><b>'+r.t+'</b><p>'+r.x+'</p><small>'+r.n+', '+r.d+'</small></figure>'}).join("")}
+function render(){var a=list();$("#grid").innerHTML=a.map(card).join("");$("#em").hidden=a.length>0;$("#rc").textContent=a.length+(a.length===1?" kurti":" kurtis");
+$("#cats").innerHTML=CATS.map(function(c){return '<button class="chip" data-a="cat" data-v="'+c+'" aria-pressed="'+(st.cat===c)+'">'+c+'</button>'}).join("")+'<button class="chip" data-a="wishf" aria-pressed="'+st.wish+'">♥ Saved only</button>';
+$("#szs").innerHTML=SZ.map(function(z){return '<button class="chip" data-a="size" data-v="'+z+'" aria-pressed="'+(st.size===z)+'">'+z+'</button>'}).join(" ");
+$("#fc").textContent=fav.length;$("#fc").hidden=!fav.length;secs()}
+function tot(){var s=0,n=0;cart.forEach(function(c){s+=P[c.i].p*c.q;n+=c.q});var d=coupon?Math.round(s*.1):0,pp=pay==="upi"&&s?50:0,sh=!s||s>=FREE?0:79;return{s:s,n:n,d:d,pp:pp,sh:sh,t:s-d-pp+sh}}
+function bag(){var T=tot();$("#bc").textContent=T.n;$("#bc").hidden=!T.n;
+$("#items").innerHTML=cart.length?cart.map(function(c,k){var x=P[c.i];return '<li><div class="th" style="background:'+x.col+'22;color:'+x.col+'"><svg viewBox="0 0 100 140" aria-hidden="true"><use href="#k"/></svg></div><div class="ci"><b>'+x.n+'</b><span>'+(c.s==="Free size"?c.s:"Size "+c.s)+' · '+rs(x.p)+(c.k?'<br>'+c.k:'')+'</span><div class="q"><button data-a="dec" data-k="'+k+'" aria-label="One fewer">−</button><span>'+c.q+'</span><button data-a="inc" data-k="'+k+'" aria-label="One more">+</button><button class="rm" data-a="rm" data-k="'+k+'">Remove</button></div></div><b>'+rs(x.p*c.q)+'</b></li>'}).join(""):'<li class="e">Your bag is empty. <button class="lk" data-a="cx">Browse kurtis</button></li>';
+$("#pg").style.width=Math.min(100,T.s/FREE*100)+"%";var left=FREE-T.s;
+$("#pt").textContent=!T.s?"Free shipping above "+rs(FREE):left>0?"Add "+rs(left)+" more for free shipping":"You have free shipping";
+$("#sm").innerHTML='<div><span>Subtotal</span><span>'+rs(T.s)+'</span></div>'+(T.d?'<div><span>Coupon</span><span>−'+rs(T.d)+'</span></div>':'')+(T.pp?'<div><span>UPI discount</span><span>−'+rs(T.pp)+'</span></div>':'')+'<div><span>Shipping</span><span>'+(T.sh?rs(T.sh):"Free")+'</span></div><div class="t"><span>Total</span><span>'+rs(T.t)+'</span></div>';
+var m=["Hi Miraj.co, I would like to order:"];cart.forEach(function(c,k){var x=P[c.i];m.push((k+1)+". "+x.n+" | Size "+c.s+(c.k?" | "+c.k:"")+" x"+c.q+" | "+rs(x.p*c.q))});
+m.push("Total: "+rs(T.t)+(coupon?" (coupon MIRAJ10)":""),"Payment: "+(pay==="upi"?"UPI":"Cash on delivery"));if($("#pin").value)m.push("Pincode: "+$("#pin").value);m.push("Name: "+$("#nm").value);
+$("#wa").href="https://wa.me/"+PH+"?text="+encodeURIComponent(m.join("\n"));save()}
+function pills(){var x=P[cur],L=x.s[0]==="Free size"?x.s:SZ;$("#pls").innerHTML=L.map(function(z){return '<button class="pill" data-a="pick" data-v="'+z+'" aria-pressed="'+(sel===z)+'"'+(x.s.indexOf(z)>-1?'':' disabled')+'>'+z+'</button>'}).join("")}
+function openPd(i){cur=i;var x=P[i],sti=x.g.indexOf("Stitched")>-1;sel=x.s[0]==="Free size"?"Free size":x.s.indexOf(st.pref)>-1?st.pref:"";var f=fav.indexOf(i)>-1;
+$("#pdb").innerHTML='<div class="pdg"><div class="big'+(IMG[x.i]?' ph':'')+'" style="background:'+x.col+'22">'+pic(x)+'</div><div><h2>'+x.n+'</h2><span class="fab">'+x.f+' · '+(sti?'Stitched':'Unstitched')+'</span><p><b style="font-size:1.4rem">'+rs(x.p)+'</b>'+(x.o>x.p?' <s>'+rs(x.o)+'</s>':'')+'</p><p>'+x.d+'</p><p><b>Size</b> <button class="lk" data-a="sg">Size guide</button></p><div id="pls"></div>'+(sti?'<div class="cu"><label>Neckline <select id="nk"><option>Round neck</option><option>V neck</option><option>Boat neck</option><option>Collar</option></select></label><label>Sleeve <select id="sl"><option>3/4 sleeve</option><option>Short sleeve</option><option>Full sleeve</option><option>Sleeveless</option></select></label></div>':'')+'<p><button class="btn" data-a="add"'+(x.sold?' disabled style="opacity:.5"':'')+'>'+(x.sold?'Sold out':'Add to bag')+'</button> <button class="btn o" data-a="heart" data-i="'+i+'" id="hb">'+(f?'Saved':'Save for later')+'</button></p></div></div>';pills();$("#pd").showModal()}
+function openBag(o){var c=$("#cart");c.classList.toggle("open",o);c.inert=!o;$("#ov").className=o?"on":"";if(o)c.querySelector(".x").focus()}
+function sync(){render()}
+document.addEventListener("click",function(e){var t=e.target.closest("[data-a]");
+if(e.target.tagName==="DIALOG"){e.target.close();return}if(!t)return;var a=t.dataset.a,v=t.dataset.v,i=+t.dataset.i,k=+t.dataset.k;
+if(a==="cat"){st.cat=v;sync();if(t.dataset.go)$("#shop").scrollIntoView()}
+else if(a==="size"){st.size=st.size===v?"":v;sync()}
+else if(a==="wishf"){st.wish=!st.wish;sync();if(st.wish)location.hash="shop"}
+else if(a==="clr"){st.cat="All";st.size="";st.max=4000;st.q="";st.wish=false;$("#q").value="";$("#pr").value=4000;$("#pl").textContent="₹4,000";sync()}
+else if(a==="open"){openPd(i)}
+else if(a==="heart"){e.stopPropagation();var j=fav.indexOf(i);if(j>-1)fav.splice(j,1);else{fav.push(i);toast("Saved")}save();if(t.id==="hb")t.textContent=j>-1?"Save for later":"Saved";sync()}
+else if(a==="close"){t.closest("dialog").close()}
+else if(a==="sg"){$("#sz").showModal()}
+else if(a==="photos"){$("#pf").click()}
+else if(a==="pick"){sel=v;pills()}
+else if(a==="add"){if(!sel){toast("Pick a size first");return}var kk=$("#nk")?$("#nk").value+", "+$("#sl").value:"";var c=cart.filter(function(c){return c.i===cur&&c.s===sel&&(c.k||"")===kk})[0];if(c)c.q++;else cart.push({i:cur,s:sel,q:1,k:kk});if(SZ.indexOf(sel)>-1)st.pref=sel;$("#pd").close();bag();toast("Added to your bag")}
+else if(a==="bag"){openBag(true)}else if(a==="cx"){openBag(false)}
+else if(a==="inc"){cart[k].q++;bag()}else if(a==="dec"){if(--cart[k].q<1)cart.splice(k,1);bag()}else if(a==="rm"){cart.splice(k,1);bag()}
+else if(a==="cpn"){coupon=$("#cpn").value.trim().toUpperCase()==="MIRAJ10";$("#cm").textContent=coupon?"MIRAJ10 applied, 10% off":"That code is not valid";bag()}
+else if(a==="pin"){var p=$("#pin").value.trim();$("#pm").textContent=!/^[1-9]\d{5}$/.test(p)?"Enter a valid 6-digit pincode":p.indexOf("600")===0?"We deliver to "+p+" in 1 to 2 days":"We deliver to "+p+" in about 3 to 6 days (estimate)"}
+else if(a==="wa"){if(!cart.length){e.preventDefault();toast("Add a kurti to your bag first")}else if(!$("#nm").value.trim()){e.preventDefault();toast("Enter your name first");$("#nm").focus()}}
+});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")openBag(false);if(e.key==="Enter"&&e.target.classList.contains("card"))e.target.click()});
+$("#q").addEventListener("input",function(e){st.q=e.target.value;sync()});
+$("#so").addEventListener("change",function(e){st.sort=e.target.value;sync()});
+$("#pr").addEventListener("input",function(e){st.max=+e.target.value;$("#pl").textContent=rs(st.max);sync()});
+$("#nm").addEventListener("input",bag);$("#pin").addEventListener("input",bag);
+document.querySelectorAll("[name=pay]").forEach(function(r){r.addEventListener("change",function(e){pay=e.target.value;bag()})});
+$("#bu").addEventListener("input",function(e){var b=+e.target.value,r="";if(b>=28)r=b<=34?"S":b<=36?"M":b<=38?"L":b<=41?"XL":b<=44?"XXL":"Message us for custom stitching";if(SZ.indexOf(r)>-1){st.pref=r;r="Your size: "+r}$("#fr").textContent=r;save()});
+$("#pf").addEventListener("change",function(e){var fl=[].slice.call(e.target.files).slice(0,P.length),n=0;fl.forEach(function(f,k){var r=new FileReader();r.onload=function(){var m=new Image();m.onload=function(){var z=Math.min(1,640/m.width),c=document.createElement("canvas");c.width=m.width*z;c.height=m.height*z;c.getContext("2d").drawImage(m,0,0,c.width,c.height);IMG[k]=c.toDataURL("image/jpeg",.8);if(++n===fl.length){sync();toast("Photos added to the first "+fl.length+" kurtis")}};m.src=r.result};r.readAsDataURL(f)})});
+var WC="";$("#wf").href="https://wa.me/"+PH;$("#wc").href=$("#wc2").href=WC||"https://wa.me/"+PH;$("#wn").href="https://wa.me/"+PH;revs();
+render();bag();
+</script>
+</body>
+</html>
